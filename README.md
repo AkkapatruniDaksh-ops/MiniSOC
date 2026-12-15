@@ -71,34 +71,25 @@ The first registered account becomes the administrator. Subsequent accounts are 
 - Audit logging for important activities
 - Role-based access control
 
+
 ## System Architecture
 
 ```mermaid
 flowchart TD
-    A[Sample Security Logs]
-    B[CSV Upload]
-    C[Log Parser]
-    D[Detection Engine]
-    E[(SQLite Database)]
-    F[Streamlit Dashboard]
-    G[Security Analytics]
-    H[Alert Management]
-    I[Incident Investigation]
-    J[Report Export]
-
-    A --> C
-    B --> C
-    C --> D
-    C --> E
+    A["Sample Security Logs"] --> C["Log Parser"]
+    B["CSV Upload"] --> C
+    C --> D["Detection Engine"]
+    C --> E[("SQLite Database")]
     D --> E
-    E --> F
-    F --> G
-    F --> H
-    F --> I
-    F --> J
+    E --> F["Streamlit Dashboard"]
+    F --> G["Security Analytics"]
+    F --> H["Alert Management"]
+    F --> I["Incident Investigation"]
+    F --> J["Report Export"]
 ```
 
 *Conceptual architecture of the MiniSOC event-processing and investigation workflow.*
+
 
 ## Technology Stack
 
