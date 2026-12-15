@@ -4,3 +4,7 @@ __pycache__/
 *.py[cod]
 minisoc.db
 .streamlit/secrets.toml
+# Environment variables
+.env
+.env.*
+!.env.example
