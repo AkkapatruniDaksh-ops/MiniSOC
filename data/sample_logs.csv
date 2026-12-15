@@ -1,0 +1,59 @@
+timestamp,source_ip,username,event_type,status,message
+2026-10-24 10:25:13.925004+00:00,10.0.0.5,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 10:31:13.925004+00:00,10.0.0.5,student,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 10:41:13.925004+00:00,192.168.1.10,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 10:44:13.925004+00:00,10.0.0.5,charlie,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 10:49:13.925004+00:00,10.0.0.5,bob,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 10:50:13.925004+00:00,192.168.1.10,student,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 10:54:13.925004+00:00,192.168.1.11,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 10:57:13.925004+00:00,192.168.1.10,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 11:07:13.925004+00:00,192.168.1.10,admin,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 11:08:13.925004+00:00,10.0.0.5,bob,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 11:28:13.925004+00:00,10.0.0.5,charlie,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 11:37:13.925004+00:00,192.168.1.10,admin,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 11:53:13.925004+00:00,192.168.1.11,student,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 11:57:13.925004+00:00,192.168.1.11,bob,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:04:13.925004+00:00,192.168.1.11,charlie,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:08:13.925004+00:00,192.168.1.10,admin,LOGIN,FAILED,Invalid password
+2026-10-24 12:10:13.925004+00:00,203.0.113.25,student,LOGIN,FAILED,Invalid password
+2026-10-24 12:10:13.925004+00:00,192.168.1.10,bob,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:13:13.925004+00:00,198.51.100.42,charlie,LOGIN,FAILED,Invalid password
+2026-10-24 12:14:13.925004+00:00,192.168.1.10,bob,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:15:13.925004+00:00,10.0.0.5,student,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:17:13.925004+00:00,192.168.1.10,admin,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:28:13.925004+00:00,10.0.0.5,charlie,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:29:13.925004+00:00,192.168.1.11,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:29:13.925004+00:00,192.168.1.10,student,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:31:13.925004+00:00,10.0.0.5,charlie,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:33:13.925004+00:00,10.0.0.5,bob,LOGIN,FAILED,Invalid password
+2026-10-24 12:34:13.925004+00:00,203.0.113.25,bob,LOGIN,FAILED,Invalid password
+2026-10-24 12:34:13.925004+00:00,10.0.0.5,student,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:36:13.925004+00:00,198.51.100.42,admin,LOGIN,FAILED,Invalid password
+2026-10-24 12:43:13.925004+00:00,192.168.1.11,charlie,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:43:13.925004+00:00,192.168.1.11,admin,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:44:13.925004+00:00,10.0.0.5,admin,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:44:13.925004+00:00,192.168.1.11,admin,LOGIN,FAILED,Invalid password
+2026-10-24 12:49:13.925004+00:00,10.0.0.5,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 12:51:13.925004+00:00,192.168.1.11,bob,LOGIN,FAILED,Invalid password
+2026-10-24 12:59:13.925004+00:00,192.168.1.11,charlie,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 13:01:13.925004+00:00,192.168.1.11,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 13:02:13.925004+00:00,10.0.0.5,admin,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 13:04:13.925004+00:00,10.0.0.5,charlie,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 13:05:13.925004+00:00,192.168.1.11,admin,LOGIN,FAILED,Invalid password
+2026-10-24 13:07:13.925004+00:00,198.51.100.42,admin,LOGIN,FAILED,Invalid password
+2026-10-24 13:10:13.925004+00:00,192.168.1.10,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 13:13:13.925004+00:00,192.168.1.10,alice,LOGIN,FAILED,Invalid password
+2026-10-24 13:13:13.925004+00:00,10.0.0.5,bob,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 13:16:13.925004+00:00,192.168.1.10,alice,LOGIN,SUCCESS,User authenticated successfully
+2026-10-24 13:16:13.925004+00:00,192.168.1.11,student,LOGIN,FAILED,Invalid password
+2026-10-24 13:17:13.925004+00:00,203.0.113.25,admin,LOGIN,FAILED,Repeated authentication failure
+2026-10-24 13:17:33.925004+00:00,203.0.113.25,admin,LOGIN,FAILED,Repeated authentication failure
+2026-10-24 13:17:53.925004+00:00,203.0.113.25,admin,LOGIN,FAILED,Repeated authentication failure
+2026-10-24 13:18:13.925004+00:00,203.0.113.25,admin,LOGIN,FAILED,Repeated authentication failure
+2026-10-24 13:18:33.925004+00:00,203.0.113.25,admin,LOGIN,FAILED,Repeated authentication failure
+2026-10-24 13:18:53.925004+00:00,203.0.113.25,admin,LOGIN,FAILED,Repeated authentication failure
+2026-10-24 13:19:13.925004+00:00,203.0.113.25,admin,LOGIN,FAILED,Repeated authentication failure
+2026-10-24 13:19:13.925004+00:00,203.0.113.25,admin,LOGIN,SUCCESS,Successful authentication after repeated failures
+2026-10-24 13:19:33.925004+00:00,203.0.113.25,admin,LOGIN,FAILED,Repeated authentication failure
+2026-10-24 13:21:13.925004+00:00,198.51.100.42,admin,PRIVILEGED_ACTION,SUCCESS,Administrator privilege used
+2026-10-24 13:23:13.925004+00:00,192.168.1.10,alice,LOGOUT,SUCCESS,User logged out
